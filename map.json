@@ -1,0 +1,20 @@
+{
+  "_help": "Edit this file for YOUR corridor. Each node = one ArUco marker id. Write instructions as the user hears them when standing in front of that marker, facing it. 'steps' is used to pick the shortest route.",
+  "nodes": [
+    {"id": 0, "name": "Entrance"},
+    {"id": 1, "name": "Reception"},
+    {"id": 2, "name": "Library"},
+    {"id": 3, "name": "Computer Lab"},
+    {"id": 4, "name": "Canteen"}
+  ],
+  "edges": [
+    {"from": 0, "to": 1, "steps": 10, "instruction": "Walk straight about 10 steps",
+     "reverse_instruction": "Walk straight about 10 steps to the entrance"},
+    {"from": 1, "to": 2, "steps": 15, "instruction": "Turn left and walk about 15 steps",
+     "reverse_instruction": "Turn right and walk about 15 steps"},
+    {"from": 1, "to": 3, "steps": 12, "instruction": "Turn right and walk about 12 steps",
+     "reverse_instruction": "Turn left and walk about 12 steps"},
+    {"from": 3, "to": 4, "steps": 8, "instruction": "Walk straight about 8 steps",
+     "reverse_instruction": "Walk straight about 8 steps"}
+  ]
+}
